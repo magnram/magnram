@@ -4,12 +4,34 @@ I'm CTO and co-founder of [Proly](https://prolyapp.com), and CEO and co-founder 
 
 ## Apps
 
-| | What it is | Built with |
-|---|---|---|
-| **[Proly](https://prolyapp.com)** | Procurement for the construction industry, from project documents to signed contract. I am CTO and co-founder. | TypeScript, Next.js, Postgres |
-| **[Penge](https://penge.app)** | Budget app that gathers all your bank accounts in one place, with support for 2300+ European banks. I am CEO and co-founder.<br><sub><!-- auto:penge --><a href="https://apps.apple.com/app/id6502108069">App Store</a> · 4.9 of 5 from 31 ratings in Norway · version 1.26<!-- /auto:penge --></sub> | Swift, Kotlin, TypeScript, Rust, Postgres |
-| **[NotchPrompter](https://github.com/magnram/notchprompter)** | Teleprompter for the Mac that sits under your camera and follows your voice. Free and open source.<br><sub><!-- auto:notchprompter --><a href="https://apps.apple.com/app/id6815206814">App Store</a> · version 1.3 · 41 stars on GitHub<!-- /auto:notchprompter --></sub> | Swift, AppKit, SwiftUI |
-| **[Minigolf](https://apps.apple.com/no/app/minigolf-scorekort/id6811814977)** | Scorecard for minigolf on the iPhone. | Swift |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://prolyapp.com"><img src="images/proly.jpg" alt="Proly: contractor procurement for construction"></a>
+<br><b><a href="https://prolyapp.com">Proly</a></b> · CTO and co-founder
+<br>Procurement for the construction industry, from project documents to signed contract.
+<br><sub>TypeScript, Next.js, Postgres</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://penge.app"><img src="images/penge.png" alt="Penge: budget app with all your banks in one place"></a>
+<br><b><a href="https://penge.app">Penge</a></b> · CEO and co-founder
+<br>Budget app that gathers all your bank accounts in one place, with support for 2300+ European banks.
+<br><sub>Swift, Kotlin, TypeScript, Rust, Postgres</sub>
+<br><sub><!-- auto:penge --><a href="https://apps.apple.com/app/id6502108069">App Store</a> · 4.9 of 5 from 31 ratings in Norway · version 1.26<!-- /auto:penge --></sub>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<a href="https://github.com/magnram/notchprompter"><img src="https://raw.githubusercontent.com/magnram/notchprompter/main/.github/readme/demo.gif" width="100%" alt="NotchPrompter: the script hangs under the camera and the words fade as they are said"></a>
+<br><b><a href="https://github.com/magnram/notchprompter">NotchPrompter</a></b> · my own open source app
+<br>Teleprompter for the Mac that sits under your camera and follows your voice.
+<br><sub>Swift, AppKit, SwiftUI</sub>
+<br><sub><!-- auto:notchprompter --><a href="https://apps.apple.com/app/id6815206814">App Store</a> · version 1.3 · 41 stars on GitHub<!-- /auto:notchprompter --></sub>
+</td>
+</tr>
+</table>
+
+I also made [Minigolf](https://apps.apple.com/no/app/minigolf-scorekort/id6811814977), a scorecard for the iPhone.
 
 ## Open source
 
