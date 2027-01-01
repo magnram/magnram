@@ -1,6 +1,6 @@
 # Hi, I'm Magnus
 
-I'm CTO and co-founder of [Proly](https://prolyapp.com), and CEO and co-founder of [Penge](https://penge.app). I live in Oslo and like to take a product all the way: the idea, the design, the app, the backend and the release. Most of what I make is in Swift and TypeScript.
+I'm CTO and co-founder of [Proly](https://prolyapp.com), where we make procurement easier for the construction industry. I also co-founded the budget app [Penge](https://penge.app). I live in Oslo and like to take a product all the way: the idea, the design, the app, the backend and the release. Most of what I make is in Swift and TypeScript.
 
 ## Apps
 
@@ -14,7 +14,7 @@ I'm CTO and co-founder of [Proly](https://prolyapp.com), and CEO and co-founder 
 </td>
 <td width="50%" valign="top">
 <a href="https://penge.app"><img src="images/penge.png" alt="Penge: budget app with all your banks in one place"></a>
-<br><b><a href="https://penge.app">Penge</a></b> · CEO and co-founder
+<br><b><a href="https://penge.app">Penge</a></b> · co-founder
 <br>Budget app that gathers all your bank accounts in one place, with support for 2300+ European banks.
 <br><sub>Swift, Kotlin, TypeScript, Rust, Postgres</sub>
 <br><sub><!-- auto:penge --><a href="https://apps.apple.com/app/id6502108069">App Store</a> · 4.9 of 5 from 31 ratings in Norway · version 1.26<!-- /auto:penge --></sub>
